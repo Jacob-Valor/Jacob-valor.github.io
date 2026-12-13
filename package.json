@@ -14,7 +14,7 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "@rspress/core": "^2.1.6"
+    "@rspress/core": "^2.2.0"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
